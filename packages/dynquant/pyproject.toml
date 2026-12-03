@@ -30,7 +30,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-authors = [{ name = "DynQuant authors" }]
+authors = [{ name = "Vikram Pal" }, { name = "Manpreet Kour" }]
 keywords = ["quantization", "llm", "transformers", "mixed-precision", "moe", "compression", "cuda"]
 classifiers = [
     "Development Status :: 3 - Alpha",

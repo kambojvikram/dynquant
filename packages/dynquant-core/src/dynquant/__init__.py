@@ -1,5 +1,7 @@
 """DynQuant -- training-dynamics-driven mixed-precision LLM quantization.
 
+Authors: Vikram Pal and Manpreet Kour.
+
 DynQuant decides *per weight matrix* how many bits it deserves, using two signals
 harvested from the fine-tune you were going to run anyway:
 

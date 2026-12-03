@@ -364,6 +364,11 @@ pip install --no-build-isolation -e packages/dynquant-kernels   # needs nvcc + c
 environment pip resolves the newest torch, and an extension linked against a
 different libtorch than the one you run fails to import.
 
+## Authors
+
+DynQuant is the joint work of **Vikram Pal** and **Manpreet Kour**, who are co-authors
+of the [whitepaper](docs/whitepaper/dynquant-whitepaper.tex) and of this code.
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
